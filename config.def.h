@@ -137,7 +137,8 @@ static const Key keys[] = {
 	{ 0,            XF86XK_MonBrightnessUp,    spawn,          {.v = upbrightness } },
 	{ 0,            XF86XK_MonBrightnessDown,  spawn,          {.v = downbrightness } },
 	{ MODKEY|ControlMask|ShiftMask, XK_q,      quit,           {1} }, 
-	{ MODKEY|ShiftMask,             XK_z,	   spawn,          {.v = &layouts[0] } },
+	// { MODKEY|ShiftMask,             XK_z,	   spawn,          {.v = &layouts[0] } },
+	{ MODKEY|ShiftMask,             XK_z,	   unfloatvisible, {.v = &layouts[0] } },
 };
 
 /* button definitions */
