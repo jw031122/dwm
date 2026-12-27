@@ -148,7 +148,7 @@ static const Key keys[] = {
 	{ MODKEY|ShiftMask,             XK_q,      quit,           {0} },
 	{ 0,            XF86XK_MonBrightnessUp,    spawn,          {.v = upbrightness } },
 	{ 0,            XF86XK_MonBrightnessDown,  spawn,          {.v = downbrightness } },
-	{ MODKEY|ControlMask|ShiftMask, XK_q,      quit,           {1} }, 
+	{ MODKEY|ShiftMask,		XK_c,      quit,           {1} }, 
 	// { MODKEY|ShiftMask,             XK_z,	   spawn,          {.v = &layouts[0] } },
 	{ 0,            XF86XK_AudioRaiseVolume,   spawn,          {.v = &volumecontrol[0]} },
 	{ 0,            XF86XK_AudioLowerVolume,   spawn,          {.v = &volumecontrol[1]} },
