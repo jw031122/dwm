@@ -27,11 +27,12 @@ static const char *colors[][3]      = {
 };
 
 static const char *const autostart[] = {
-	"st", NULL,
 	"xrdb", "-merge", "/home/damu/.Xresources", NULL,
 	"feh", "--bg-fill", "--randomize", "--recursive", "/home/damu/Pictures/wallpapers", NULL,
 	"picom", "-b", NULL,
 	"dunst", NULL,
+	"slstatus", NULL,
+	"st", NULL,
 	NULL /* terminate */
 };
 
