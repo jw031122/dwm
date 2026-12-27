@@ -33,6 +33,7 @@ static const char *const autostart[] = {
 	"dunst", NULL,
 	"slstatus", NULL,
 	"st", NULL,
+	"gammastep", NULL,
 	NULL /* terminate */
 };
 
