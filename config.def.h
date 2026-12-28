@@ -27,13 +27,13 @@ static const char *colors[][3]      = {
 };
 
 static const char *const autostart[] = {
+	"gammastep", NULL,
 	"xrdb", "-merge", "/home/damu/.Xresources", NULL,
 	"feh", "--bg-fill", "--randomize", "--recursive", "/home/damu/Pictures/wallpapers", NULL,
 	"picom", "-b", NULL,
 	"dunst", NULL,
-	"slstatus", NULL,
 	"st", NULL,
-	"gammastep", NULL,
+	"slstatus", NULL,
 	NULL /* terminate */
 };
 
@@ -103,6 +103,7 @@ static const char *volumecontrol[3][5] = {
 	{ "wpctl", "set-volume", "@DEFAULT_AUDIO_SINK@", "5%-", NULL },
 	{ "wpctl", "set-mute", "@DEFAULT_AUDIO_SINK@", "toggle", NULL },
 };
+static const char *xfecmd[] = { "xfe", NULL };
 
 #include "movestack.c"
 #include "unfloat.c"
@@ -150,12 +151,13 @@ static const Key keys[] = {
 	{ MODKEY|ShiftMask,             XK_q,      quit,           {0} },
 	{ 0,            XF86XK_MonBrightnessUp,    spawn,          {.v = upbrightness } },
 	{ 0,            XF86XK_MonBrightnessDown,  spawn,          {.v = downbrightness } },
-	{ MODKEY|ShiftMask,		XK_c,      quit,           {1} }, 
+	{ MODKEY|ShiftMask,		XK_c,      quit,           {1} },
 	// { MODKEY|ShiftMask,             XK_z,	   spawn,          {.v = &layouts[0] } },
 	{ 0,            XF86XK_AudioRaiseVolume,   spawn,          {.v = &volumecontrol[0]} },
 	{ 0,            XF86XK_AudioLowerVolume,   spawn,          {.v = &volumecontrol[1]} },
 	{ 0,            XF86XK_AudioMute,	   spawn,          {.v = &volumecontrol[2]} },
 	{ MODKEY|ShiftMask,             XK_z,	   unfloatvisible, {.v = &layouts[0] } },
+	{ MODKEY,			XK_e,	   spawn,	   {.v = xfecmd } }
 };
 
 /* button definitions */
