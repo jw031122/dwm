@@ -44,7 +44,7 @@ static const Rule rules[] = {
 };
 
 /* layout(s) */
-static float mfact = 0.55;           /* factor of master area size [0.05..0.95] */
+static float mfact = 0.50;           /* factor of master area size [0.05..0.95] */
 static int nmaster = 1;              /* number of clients in master area */
 static int resizehints = 1;          /* 1 means respect size hints in tiled resizals */
 
@@ -120,6 +120,8 @@ static const Key keys[] = {
 	{ MODKEY,                       XK_period, focusmon,       {.i = +1 } },
 	{ MODKEY|ShiftMask,             XK_comma,  tagmon,         {.i = -1 } },
 	{ MODKEY|ShiftMask,             XK_period, tagmon,         {.i = +1 } },
+	{ MODKEY|ControlMask,           XK_comma,  cyclelayout,    {.i = -1 } },
+	{ MODKEY|ControlMask,           XK_period, cyclelayout,	   {.i = +1 } },
 	{ MODKEY,                       XK_F5,     xresreload,     {0} },
 	TAGKEYS(                        XK_1,                      0)
 	TAGKEYS(                        XK_2,                      1)
